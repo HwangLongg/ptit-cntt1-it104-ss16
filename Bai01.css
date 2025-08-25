@@ -1,0 +1,28 @@
+.subject-container {
+  background-color: #1e1e1e;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.subject-container h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.subject-container ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.subject-container li {
+  background-color: #d1f2ff;
+  color: black;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  font-size: 18px;
+}

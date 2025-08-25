@@ -1,0 +1,40 @@
+.container {
+  width: 400px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.container.light {
+  background-color: #ffffff;
+  color: #000000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container.dark {
+  background-color: #121212;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.btn-switch {
+  background-color: #0d6efd;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn-switch:hover {
+  background-color: #0b5ed7;
+}
